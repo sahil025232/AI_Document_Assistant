@@ -1,0 +1,12 @@
+
+.venv/
+venv/
+.env
+__pycache__/
+*.pyc
+*.pdf
+data/uploaded_pdfs/
+vector_db/
+.vscode/
+.DS_Store
+Thumbs.db
